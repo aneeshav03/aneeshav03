@@ -1,11 +1,11 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:017E84&height=200&section=header&text=Aneesh%20AV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Odoo%20%C2%B7%20ERP%20%C2%B7%20AI%20Automation&descAlignY=56&descSize=18" alt="Aneesh AV" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:017E84&height=200&section=header&text=Aneesh%20AV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Odoo%20%26%20ERP%20Lead%20%C2%B7%20Integrations%20%C2%B7%20AI%20Agents&descAlignY=56&descSize=18" alt="Aneesh AV" />
 </p>
 
 <p align="center">
   <a href="https://github.com/aneeshav03">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=017E84&center=true&vCenter=true&width=640&lines=Odoo+%2F+IT+Systems+Lead;Building+custom+Odoo+19+modules;Wiring+hardware+%2B+APIs+into+ERP;Shipping+AI+agents+that+do+real+work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=017E84&center=true&vCenter=true&width=640&lines=Odoo+%26+ERP+Lead+%C2%B7+12%2B+years;Building+custom+Odoo+19+modules;Wiring+hardware+%2B+APIs+into+ERP;AI+agents+%26+MCP+for+ERP" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,12 +18,16 @@
 
 ### 👋 About me
 
-I lead IT and ERP systems for a growing business, turning Odoo into the backbone of day-to-day operations — and increasingly, teaching it to work alongside AI.
+I build and run Odoo ERP platforms that operations and finance teams rely on every day — and increasingly, teach them to work alongside AI.
 
-- 🧩 **Odoo specialist** — custom modules, portals, workflows and integrations on Odoo 19 / Odoo.sh
-- 🔌 **Integration builder** — connecting weighbridges, scale-ticket platforms, cameras and third-party APIs straight into the ERP
+**12+ years across Odoo/OpenERP**: end-to-end implementations, multi-company architecture, legacy migrations and custom modules in Python and OWL. I've led delivery teams across **Australia, Europe and the Middle East**, covering Accounting, Inventory, Manufacturing, Purchase, HR and Helpdesk.
+
+- 🧩 **Odoo specialist** — custom modules, portals, workflows and integrations on Odoo 16–19 / Odoo.sh / on-premise
+- 🔌 **Integration builder** — weighbridges, scale-ticket platforms, cameras, Xero, Asana, Algolia and third-party APIs straight into the ERP
 - 🤖 **AI & automation** — MCP servers, IT-ops agents and vision pipelines that remove manual work
-- 📍 **Based in** Australia
+- 👥 **Team lead** — led engineering teams of up to 7 and delivered for 12+ client organisations
+- ✍️ **Writing about** Odoo 20, AI agents in ERP, and practical lessons from real implementations
+- 📍 **Based in** Melbourne, Australia
 - 📚 **Currently learning** — applied AI engineering: LLM apps, agents, RAG and evaluation
 
 ---
@@ -38,6 +42,19 @@ I lead IT and ERP systems for a growing business, turning Odoo into the backbone
 | ⚖️ **Weighbridge Middleware** | Streams live weight readings from industrial scale indicators into Odoo |
 | 🔄 **Scale-ticket Integration** | Syncs purchase and scale-ticket transactions from an external platform into Odoo |
 | 👥 **Employee Portal** | Odoo 19 module for attendance, check-in widget and geofencing |
+
+---
+
+### 💼 Experience
+
+| Period | Role | Highlights |
+|---|---|---|
+| 2026 – now | **Odoo Implementation & Development Lead** · ReSource E-Waste Recycling, Melbourne | Weighbridge → Odoo middleware, ReMatter scale-ticket sync, Odoo 19 geofenced employee portal, Odoo MCP server for AI agents |
+| 2024 – 2025 | **Senior ERP Engineer** · Taco Technologies, Sydney | Custom finance/service modules (−35% manual work), Xero & Asana integrations (−40% admin), 15k+ record Zendesk → Odoo Helpdesk migration, PostgreSQL tuning (−25% load times) |
+| 2022 – 2023 | **Team Lead – Managed Services** · much. GmbH | Led a 7-person team across 12+ clients, Odoo 16/17 Enterprise on Odoo.sh & on-prem, Algolia search integration (2× faster lookup) |
+| 2019 – 2022 | **Senior ERP Solutions Architect / Project Lead** · ISEC | Multi-company rollouts across 3 business units, HR attendance for 600+ staff, 20+ custom reports & dashboards, +60% adoption through training |
+| 2016 – 2019 | **ERP Team Lead & Technical Specialist** · GAIT | Enterprise Odoo deployments, automation & reporting (+50% efficiency), Azure / DigitalOcean hosting |
+| 2012 – 2016 | **ERP Developer** · Bin Ghashash Al-Omari Trd Est | Custom OpenERP modules & QWeb reports; promoted to Team Lead in 2013 across India & Saudi Arabia |
 
 ---
 
@@ -59,6 +76,13 @@ I lead IT and ERP systems for a growing business, turning Odoo into the backbone
   <img src="https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Odoo.sh-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
+  <img src="https://img.shields.io/badge/Xero-13B5EA?style=for-the-badge&logo=xero&logoColor=white" />
+  <img src="https://img.shields.io/badge/Algolia-003DFF?style=for-the-badge&logo=algolia&logoColor=white" />
 </p>
 
 ---
@@ -93,9 +117,10 @@ I lead IT and ERP systems for a growing business, turning Odoo into the backbone
 <p>
   <a href="https://www.linkedin.com/in/aneeshav03/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/aneeshav03"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:codewithaneesh@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-💬 Ask me about **Odoo development, ERP integrations, or building AI agents for operations**.
+💬 Open to conversations about **Odoo, ERP integration and business automation** — or building AI agents for operations.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:017E84,100:714B67&height=110&section=footer" />
