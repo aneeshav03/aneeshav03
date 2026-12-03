@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:017E84&height=200&section=header&text=Aneesh%20AV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Odoo%20%26%20ERP%20Lead%20%C2%B7%20Integrations%20%C2%B7%20AI%20Agents&descAlignY=56&descSize=18" alt="Aneesh AV" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:017E84&height=200&section=header&text=Aneesh%20AV&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Odoo%20and%20ERP%20Lead%20%C2%B7%20Integrations%20%C2%B7%20AI%20Agents&descAlignY=56&descSize=18" alt="Aneesh AV" />
 </p>
 
 <p align="center">
